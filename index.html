@@ -3,129 +3,159 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aksel Games</title>
-<meta name="description" content="Aksel Games is an independent studio making handcrafted pixel art games. Our first game, Last Chopper: Zombie Survival, is out now on the App Store.">
-<link rel="icon" href="assets/icon.png?v=2">
+<title>Aksel Games: Last Chopper, Hollowlings, Visa Desk</title>
+<meta name="description" content="Aksel Games is a small indie studio making mobile games with very different moods: Last Chopper, a zombie bullet heaven, Hollowlings, a cozy match 3 RPG, and Visa Desk, a funny passport game.">
+<link rel="canonical" href="https://selimakoguz.github.io/">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/marka/simge-48.png">
+<link rel="apple-touch-icon" href="assets/marka/simge-180.png">
+<meta name="theme-color" content="#17132b">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://selimakoguz.github.io/">
 <meta property="og:title" content="Aksel Games">
-<meta property="og:description" content="Last Chopper: Zombie Survival is out now on the App Store.">
-<meta property="og:image" content="https://selimakoguz.github.io/assets/last-chopper.png?v=2">
+<meta property="og:description" content="Small studio, many worlds. Last Chopper, Hollowlings and Visa Desk.">
+<meta property="og:image" content="https://selimakoguz.github.io/assets/marka/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Aksel Games","url":"https://selimakoguz.github.io/","logo":"https://selimakoguz.github.io/assets/marka/simge-512.png","email":"akselgames@akoguz.com","sameAs":["https://www.youtube.com/@AkselGamesStudio","https://www.instagram.com/akselgamesofficial/"]}
+</script>
 <style>
-  @font-face { font-family: "Jersey 10"; src: url("assets/jersey10.woff2") format("woff2"); font-display: swap; }
-  :root {
-    --bg: #15171a; --panel: #1f2226; --edge: #0b0c0e; --line: #3a3f45;
-    --text: #e8e2d4; --muted: #a39d90; --gold: #ffd23f; --gold-dark: #b8860b; --green: #7fc34a;
-  }
+  @font-face { font-family: "Baloo 2"; src: url("assets/baloo2-latin.woff2") format("woff2"); font-weight: 400 800; font-display: swap; }
+  :root { --gece: #17132b; --panel: #221b3f; --cizgi: #3a2f63; --yazi: #fff6e3; --soluk: #b9aed6; --sari: #ffd24d; --turuncu: #ff9a3c; --kirmizi: #f0483a; --mor: #6a35c9; }
   * { box-sizing: border-box; }
-  html { background: var(--bg); }
-  body {
-    margin: 0; color: var(--text); line-height: 1.55;
-    font-family: -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 17px;
-    background:
-      radial-gradient(ellipse at 50% -10%, rgba(255, 190, 90, 0.08), transparent 60%),
-      var(--bg);
-  }
-  .pixel { font-family: "Jersey 10", monospace; font-weight: normal; letter-spacing: 0.02em; }
-  img { image-rendering: pixelated; }
-  a { color: var(--gold); }
-  .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+  html { background: var(--gece); scroll-behavior: smooth; }
+  body { margin: 0; color: var(--yazi); font: 17px/1.55 -apple-system, "Segoe UI", Roboto, sans-serif; }
+  h1, h2, h3, .b { font-family: "Baloo 2", "Segoe UI", sans-serif; font-weight: 800; line-height: 1.08; }
+  a { color: var(--sari); }
+  a:focus-visible { outline: 3px solid var(--sari); outline-offset: 3px; border-radius: 6px; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
 
-  header { padding: 28px 0 18px; }
+  header { padding: 18px 0; }
   header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-  .brand { font-size: 40px; line-height: 1; color: var(--text); text-decoration: none; }
-  .brand b { color: var(--gold); font-weight: normal; }
-  header nav a { color: var(--muted); text-decoration: none; margin-left: 18px; font-size: 22px; }
-  header nav a:hover { color: var(--gold); }
+  .marka { display: flex; align-items: center; gap: 12px; color: var(--yazi); text-decoration: none; font-size: 24px; }
+  .marka img { width: 44px; height: 44px; border-radius: 12px; display: block; }
+  nav a { color: var(--soluk); text-decoration: none; margin-left: 22px; font-size: 18px; }
+  nav a:hover { color: var(--yazi); }
 
-  /* piksel çerçeve: köşeleri kesik, iki tonlu kenar */
-  .frame {
-    position: relative; background: var(--panel);
-    border: 4px solid var(--edge);
-    box-shadow: inset 0 0 0 2px var(--line), 0 6px 0 var(--edge);
-  }
+  .kapak { display: block; background: linear-gradient(120deg, var(--turuncu), var(--kirmizi) 45%, var(--mor)); }
+  .kapak img { display: block; width: 100%; height: auto; }
 
-  .intro { padding: 18px 0 30px; }
-  .intro h1 { font-size: 58px; line-height: 0.95; margin: 0 0 12px; }
-  .intro p { margin: 0; max-width: 560px; color: var(--muted); }
+  .giris { padding: 44px 0 34px; max-width: 720px; }
+  .giris h1 { font-size: clamp(38px, 6vw, 58px); margin: 0 0 12px; }
+  .giris p { margin: 0; color: var(--soluk); font-size: 19px; }
 
-  .game { margin-bottom: 40px; }
-  .game .banner { display: block; width: 100%; height: auto; border-bottom: 4px solid var(--edge); }
-  .game .body { display: grid; grid-template-columns: 112px 1fr; gap: 20px; padding: 22px; align-items: start; }
-  .game .icon { width: 112px; height: 112px; border: 4px solid var(--edge); box-shadow: 0 0 0 2px var(--line); }
-  .game h2 { font-size: 40px; line-height: 1; margin: 2px 0 8px; }
-  .game h2 span { color: var(--green); }
-  .game p { margin: 0 0 14px; }
-  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
-  .tags span { font-size: 20px; color: var(--muted); border: 2px solid var(--line); padding: 0 10px; }
+  .oyunlar { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-bottom: 40px; }
+  .oyun { display: flex; flex-direction: column; background: var(--panel); border: 2px solid var(--cizgi); border-radius: 20px; overflow: hidden; }
+  .oyun .res { display: block; aspect-ratio: 16 / 10; overflow: hidden; }
+  .oyun .res img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .35s; }
+  .oyun:hover .res img { transform: scale(1.04); }
+  .oyun .ic { display: flex; flex-direction: column; flex: 1; padding: 0 20px 22px; }
+  .oyun .simge { width: 76px; height: 76px; border-radius: 18px; border: 4px solid var(--panel); margin-top: -40px; position: relative; }
+  .oyun h2 { font-size: 28px; margin: 10px 0 2px; }
+  .oyun .tur { margin: 0 0 10px; font-weight: 600; }
+  .oyun p { margin: 0 0 18px; }
+  .oyun .d { color: var(--soluk); }
+  .alt { margin-top: auto; }
+  .btn { display: block; text-align: center; font-size: 20px; padding: 11px 16px 9px; border-radius: 14px; text-decoration: none; color: #22130a; background: var(--sari); }
+  .btn:hover { filter: brightness(1.07); }
+  .ikinci { display: block; text-align: center; margin-top: 12px; font-size: 15px; color: var(--soluk); }
+  .zombi .tur { color: #ff8b6b; } .uyku .tur { color: #b9a2ff; } .vize .tur { color: #6fd6ae; }
+  .uyku .btn { background: #b9a2ff; } .vize .btn { background: #6fd6ae; }
 
-  .btn {
-    display: inline-block; font-size: 26px; line-height: 1; text-decoration: none;
-    color: #1a1305; background: var(--gold); padding: 12px 20px 10px;
-    border: 4px solid var(--edge); box-shadow: inset 0 -5px 0 var(--gold-dark), 0 4px 0 var(--edge);
-  }
-  .btn:hover { filter: brightness(1.08); }
-  .btn:active { transform: translateY(3px); box-shadow: inset 0 -2px 0 var(--gold-dark), 0 1px 0 var(--edge); }
-  .soon { display: inline-block; margin-left: 14px; color: var(--muted); font-size: 22px; }
+  .takip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-bottom: 44px; }
+  .takip > div { border: 2px solid var(--cizgi); border-radius: 20px; padding: 20px; }
+  .takip h3 { font-size: 23px; margin: 0 0 6px; }
+  .takip p { margin: 0; color: var(--soluk); }
 
-  .links { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 40px; }
-  .links .frame { padding: 18px 20px; }
-  .links h3 { font-size: 28px; margin: 0 0 6px; color: var(--gold); }
-  .links p { margin: 0; color: var(--muted); }
-
-  footer { border-top: 2px solid var(--line); padding: 18px 0 34px; color: var(--muted); font-size: 15px; }
+  footer { border-top: 2px solid var(--cizgi); padding: 18px 0 34px; color: var(--soluk); font-size: 15px; }
   footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-  footer a { color: var(--muted); }
+  footer a { color: var(--soluk); }
 
-  @media (max-width: 620px) {
-    .intro h1 { font-size: 46px; }
-    .game .body { grid-template-columns: 1fr; }
-    .game .icon { width: 88px; height: 88px; }
-    .links { grid-template-columns: 1fr; }
-    .soon { display: block; margin: 12px 0 0; }
-    header nav { display: none; }
-  }
+  @media (max-width: 900px) { .oyunlar, .takip { grid-template-columns: 1fr; } .oyun .res { aspect-ratio: 21 / 10; } }
+  @media (max-width: 520px) { nav a { margin-left: 14px; font-size: 16px; } .marka { font-size: 20px; } .giris { padding: 30px 0 26px; } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .oyun .res img { transition: none; } }
 </style>
 </head>
 <body>
 
 <header>
   <div class="wrap">
-    <a class="brand pixel" href="./">AKSEL <b>GAMES</b></a>
-    <nav class="pixel">
+    <a class="marka b" href="./"><img src="assets/marka/simge-180.png" width="44" height="44" alt="">Aksel Games</a>
+    <nav class="b">
       <a href="#games">Games</a>
       <a href="#support">Support</a>
     </nav>
   </div>
 </header>
 
+<picture class="kapak">
+  <source media="(max-width: 760px)" srcset="assets/marka/kapak-dar.webp" width="1092" height="300">
+  <img src="assets/marka/kapak.webp" width="2560" height="424" alt="Aksel Games: the wolf-hooded hero of Last Chopper, two lantern bearers from Hollowlings and the officer of Visa Desk with his red stamp">
+</picture>
+
 <main class="wrap">
-  <section class="intro">
-    <h1 class="pixel">Small studio.<br>Handmade pixels.</h1>
-    <p>Aksel Games is an independent studio making handcrafted pixel art games for phones: short runs, dark streets and a lot of zombies.</p>
+  <section class="giris">
+    <h1>Small studio, many worlds.</h1>
+    <p>Aksel Games makes mobile games with very different moods. One is loud and full of zombies, one puts everybody to sleep, and one hands you a passport and asks what you think.</p>
   </section>
 
-  <section id="games" class="game frame">
-    <img class="banner" src="assets/last-chopper.png?v=2" width="1024" height="500" alt="Last Chopper: a survivor with a minigun holding off a pixel art zombie horde under the rescue helicopter">
-    <div class="body">
-      <img class="icon" src="assets/icon.png?v=2" width="112" height="112" alt="Last Chopper icon">
-      <div>
-        <h2 class="pixel">Last Chopper: <span>Zombie Survival</span></h2>
-        <p>The city has fallen. Fight through the horde, grow stronger with every wave, take down the boss and reach the helipad before the last chopper leaves.</p>
-        <div class="tags pixel"><span>Action</span><span>Survival</span><span>Roguelite</span><span>Free to play</span></div>
-        <a class="btn pixel" href="https://apps.apple.com/app/last-chopper-zombie-survival/id6846668455">Get it on the App Store</a>
-        <p style="margin:18px 0 0"><a href="https://selimakoguz.github.io/lastchopper/">More about the game</a></p>
-        <span class="soon pixel">Android version coming soon</span>
+  <section id="games" class="oyunlar">
+    <article class="oyun zombi">
+      <a class="res" href="https://selimakoguz.github.io/lastchopper/" tabindex="-1" aria-hidden="true"><img src="assets/marka/last-chopper.webp" width="1200" height="514" alt=""></a>
+      <div class="ic">
+        <img class="simge" src="assets/marka/last-chopper-simge.png" width="76" height="76" alt="">
+        <h2>Last Chopper: Zombie Survival</h2>
+        <p class="tur">Zombie bullet heaven, free to play</p>
+        <p class="d">Hold out against huge hordes with one thumb, fuse your ultimates, beat the boss and reach the last chopper before it leaves.</p>
+        <div class="alt">
+          <a class="btn b" href="https://apps.apple.com/app/last-chopper-zombie-survival/id6846668455">Get it on the App Store</a>
+          <a class="ikinci" href="https://selimakoguz.github.io/lastchopper/">More about the game. Android coming soon.</a>
+        </div>
       </div>
-    </div>
+    </article>
+
+    <article class="oyun uyku">
+      <a class="res" href="hollowlings/" tabindex="-1" aria-hidden="true"><img src="assets/marka/hollowlings.webp" width="1200" height="515" alt="" style="object-position: 76% 50%"></a>
+      <div class="ic">
+        <img class="simge" src="hollowlings/icon.png" width="76" height="76" alt="">
+        <h2>Hollowlings</h2>
+        <p class="tur">Cozy match 3 RPG</p>
+        <p class="d">Nobody dies here, they just fall asleep. Link stones, set off long chains and lull giant sleepy bosses to bed.</p>
+        <div class="alt">
+          <a class="btn b" href="hollowlings/">Meet the Hollowlings</a>
+          <span class="ikinci">Coming soon to the App Store</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="oyun vize">
+      <a class="res" href="visa-desk/" tabindex="-1" aria-hidden="true"><img src="visa-desk/assets/img/counter-1200.webp" width="1200" height="514" alt=""></a>
+      <div class="ic">
+        <img class="simge" src="assets/marka/visa-desk-simge.webp" width="76" height="76" alt="">
+        <h2>Visa Desk</h2>
+        <p class="tur">Passport and story game</p>
+        <p class="d">You run the counter at an Istanbul visa office. Listen to people, check their papers, catch the lie and bring down the stamp.</p>
+        <div class="alt">
+          <a class="btn b" href="visa-desk/">Step up to the desk</a>
+          <span class="ikinci">Coming soon to the App Store</span>
+        </div>
+      </div>
+    </article>
   </section>
 
-  <section id="support" class="links">
-    <div class="frame">
-      <h3 class="pixel">Support</h3>
-      <p>Found a bug or lost your progress? Write to <a href="mailto:akselgames@akoguz.com">akselgames@akoguz.com</a> and tell us your device and what happened.</p>
+  <section id="support" class="takip">
+    <div>
+      <h3>Support</h3>
+      <p>Found a bug or lost your progress? Write to <a href="mailto:akselgames@akoguz.com">akselgames@akoguz.com</a> with your device and what happened.</p>
     </div>
-    <div class="frame">
-      <h3 class="pixel">Privacy</h3>
-      <p>What the game stores and why: <a href="https://selimakoguz.github.io/lastchopper/privacy.html">Last Chopper privacy policy</a>.</p>
+    <div>
+      <h3>Follow along</h3>
+      <p>New clips every week on <a href="https://www.youtube.com/@AkselGamesStudio">YouTube</a> and <a href="https://www.instagram.com/akselgamesofficial/">Instagram</a>.</p>
+    </div>
+    <div>
+      <h3>Privacy</h3>
+      <p><a href="https://selimakoguz.github.io/lastchopper/privacy.html">Last Chopper</a>, <a href="hollowlings/privacy.html">Hollowlings</a>, <a href="visa-desk/privacy.html">Visa Desk</a></p>
     </div>
   </section>
 </main>
@@ -133,7 +163,7 @@
 <footer>
   <div class="wrap">
     <span>&copy; 2026 Aksel Games</span>
-    <span>Font: <a href="assets/OFL-jersey10.txt">Jersey 10</a> (SIL Open Font License)</span>
+    <span>Font: <a href="visa-desk/assets/baloo2-OFL.txt">Baloo 2</a> (SIL Open Font License)</span>
   </div>
 </footer>
 
