@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://selimakoguz.github.io/lastchopper/sitemap.xml
+Sitemap: https://selimakoguz.github.io/hollowlings/sitemap.xml
+Sitemap: https://selimakoguz.github.io/visa-desk/sitemap.xml
