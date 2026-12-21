@@ -1,0 +1,110 @@
+/* Hollowlings sitesi. Renkler oyundan: gece #15132f, köz #ffb765, kâğıt #ece3d4. */
+*{box-sizing:border-box}
+html{background:#15132f;-webkit-text-size-adjust:100%}
+body{margin:0;color:#ece3d4;background:#15132f;font:500 19px/1.6 var(--govde)}
+h1,h2,h3,.dizi span,.taslar b,.soz li{font-family:var(--bas);font-weight:700;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.15;margin:0 0 12px}
+h3{font-size:21px;line-height:1.3;margin:0 0 4px;color:#ffb765}
+p{margin:0 0 14px;text-wrap:pretty}
+ul{list-style:none;margin:0;padding:0}
+a{color:#ffb765;text-underline-offset:3px}
+a:focus-visible,ul:focus-visible,video:focus-visible{outline:3px solid #ffb765;outline-offset:3px}
+img,video{display:block;max-width:100%}
+
+.giris{position:relative;background:#15132f}
+.kapak{width:100%;height:min(82vh,43vw);min-height:460px;object-fit:cover;object-position:100% 60%}
+.giris::after{content:"";position:absolute;inset:auto 0 0;height:22%;background:linear-gradient(#15132f00,#15132f)}
+.ad{position:absolute;z-index:1;left:max(28px,calc(50% - 542px));top:12%;max-width:min(500px,42vw)}
+.ad h1{font-family:"Baslik",Georgia,serif;font-size:clamp(52px,6.4vw,96px);line-height:1;margin:0 0 14px;letter-spacing:.01em}
+.ad p{font-size:clamp(20px,1.8vw,25px);line-height:1.4;margin:0 0 24px}
+.indir,.yakinda{display:inline-block;font-weight:700;font-size:19px;line-height:1.2}
+.indir{padding:14px 24px;border-radius:8px;background:#ffb765;color:#1c1530;text-decoration:none}
+.indir:hover{background:#ffc986}
+.yakinda{color:#ffb765;border-bottom:2px solid #ffb76566;padding-bottom:5px}
+.indir[hidden],.yakinda[hidden]{display:none}
+
+.masal{max-width:1140px;margin:0 auto;padding:48px 28px 52px;display:grid;grid-template-columns:1fr 320px;gap:88px;align-items:center}
+.masal h2{margin-top:46px}
+.masal video{width:320px;height:auto;aspect-ratio:540/1170;border-radius:22px;background:#0d0c1f;box-shadow:0 0 0 1px #4a4680}
+.buyuk{font-size:clamp(21px,2.1vw,27px);line-height:1.5}
+.taslar{display:flex;gap:34px;margin-top:26px}
+.taslar li{display:flex;align-items:center;gap:12px}
+.taslar b{font-size:34px;color:#ffb765}
+.tas{position:relative;width:84px;height:84px;display:block}
+.tas img{position:absolute;inset:0;margin:auto;max-height:100%}
+.tas img:last-child{width:52%}
+.tas img[src$="gunes.webp"]+img{width:26%}
+
+.orta{max-width:1140px;margin:0 auto;padding:44px 28px}
+.orta>p{max-width:64ch}
+.dizi{display:grid;align-items:end;margin-top:40px;border-bottom:2px solid #3d3970}
+.dizi li{display:flex;flex-direction:column;align-items:center}
+.dizi img{width:auto;max-width:92%;object-fit:contain}
+.dizi span{order:2;height:0;overflow:visible;white-space:normal;text-align:center;font-size:17px;line-height:1.2;color:#b9b4dc;transform:translateY(12px)}
+.dizi{margin-bottom:62px}
+.dostlar{grid-template-columns:repeat(10,1fr);gap:0 4px}
+.dostlar img{height:116px}
+.bosslar{grid-template-columns:repeat(8,1fr);gap:0 14px}
+.bosslar img{max-height:170px}
+.bosslar .gece_balinasi img{margin-bottom:44px;max-width:118%}
+
+.ayrinti{display:grid;grid-template-columns:1fr 1fr;gap:26px 72px}
+.ayrinti p{margin:0}
+
+.serit{padding:48px 0 60px}
+.serit h2{max-width:1140px;margin:0 auto 22px;padding:0 28px}
+.serit ul{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;padding:4px max(28px,calc(50vw - 542px)) 18px;scrollbar-color:#4a4680 transparent}
+.serit li{flex:0 0 250px;scroll-snap-align:center}
+.serit img{width:100%;height:auto;border-radius:16px}
+
+.soz ul{display:flex;flex-wrap:wrap;gap:4px 34px;margin-bottom:18px}
+.soz li{font-size:clamp(26px,3.4vw,40px);line-height:1.2;color:#ffb765}
+.soz .magaza{margin-top:26px}
+
+.destek{max-width:1140px}
+.destek h3{margin-top:26px}
+.destek p{max-width:68ch}
+
+footer{max-width:1140px;margin:40px auto 0;padding:28px 28px 60px;border-top:2px solid #2b2857;font-size:16px;color:#a29dc6}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 22px;margin-bottom:16px}
+footer a{color:#ccc7ea}
+footer a[aria-current]{color:#ffb765;text-decoration:none}
+
+.basin .ust{padding-top:44px}
+.basin h1{font-size:clamp(44px,6vw,72px);line-height:1.05;margin:10px 0 10px}
+.basin h2{margin-top:26px}
+.basin table{border-collapse:collapse;width:100%}
+.basin th,.basin td{text-align:left;vertical-align:top;padding:11px 0;border-bottom:1px solid #2f2b5c}
+.basin th{width:190px;color:#a29dc6;font-weight:500;padding-right:20px}
+.basin td .yakinda{border:0;padding:0;color:inherit;font-weight:500}
+.madde{list-style:disc;padding-left:22px;max-width:70ch}
+.madde li{margin-bottom:8px}
+
+@media (max-width:900px){
+  .dostlar{grid-template-columns:repeat(5,1fr);gap:46px 4px}
+  .bosslar{grid-template-columns:repeat(4,1fr);gap:58px 14px}
+  .masal{gap:44px;grid-template-columns:1fr 280px}
+  .masal video{width:280px}
+}
+@media (max-width:760px){
+  body{font-size:18px}
+  .giris{display:flex;flex-direction:column-reverse}
+  .kapak{height:auto;min-height:0;aspect-ratio:1100/953;margin-top:6px}
+  .ad{position:relative;left:0;top:0;max-width:none;padding:34px 22px 0}
+  .ad h1{font-size:min(14vw,72px)}
+  .masal{grid-template-columns:1fr;padding:34px 22px 44px}
+  .masal video{margin:0 auto;width:min(300px,82vw)}
+  .orta{padding:34px 22px}
+  .serit h2{padding:0 22px}
+  .serit ul{padding-left:22px;padding-right:22px}
+  .serit li{flex-basis:210px}
+  .taslar{gap:18px}
+  .taslar li{gap:8px}
+  .tas{width:66px;height:66px}
+  .ayrinti{grid-template-columns:1fr}
+  .dostlar img{height:92px}
+  .bosslar img{max-height:112px}
+  .bosslar .gece_balinasi img{margin-bottom:22px}
+  .dizi span{font-size:14px}
+  .basin th{width:110px}
+}
